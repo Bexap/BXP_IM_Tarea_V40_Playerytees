@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<BOM>
+	<BO>
+		<UserTablesMD>
+			<Row>
+				<TableName>BXP_INM_CFDI_PARTEA</TableName>
+				<TableDescription>CFDI - Info aduanera de parte</TableDescription>
+				<TableType>bott_DocumentLines</TableType>
+				<Archivable>tNO</Archivable>
+			</Row>
+		</UserTablesMD>
+	</BO>
+	<BO>
+		<UserFieldsMD>
+			<Row>
+				<TableName>@BXP_INM_CFDI_PARTEA</TableName>
+				<Name>BXP_INM_LNPT</Name>
+				<Description>Clave para ligar las líneas de info aduanera a la parte en la tabla de partes</Description>
+				<Type>db_Numeric</Type>
+				<SubType>st_None</SubType>
+				<EditSize></EditSize>
+				<Mandatory>tYES</Mandatory>
+				<DefaultValue></DefaultValue>
+				<ValidValues>
+					<ValidValue>
+						<Value></Value>
+						<Description></Description>
+					</ValidValue>
+				</ValidValues>
+			</Row>
+			<Row>
+				<TableName>@BXP_INM_CFDI_PARTEA</TableName>
+				<Name>BXP_INM_NUMI</Name>
+				<Description>Número de pedimento que ampara la importación</Description>
+				<Type>db_Alpha</Type>
+				<SubType></SubType>
+				<EditSize>150</EditSize>
+				<Mandatory>tYES</Mandatory>
+				<DefaultValue></DefaultValue>
+				<ValidValues>
+					<ValidValue>
+						<Value></Value>
+						<Description></Description>
+					</ValidValue>
+				</ValidValues>
+			</Row>
+		</UserFieldsMD>
+	</BO>
+</BOM>

@@ -1,0 +1,3 @@
+		select oa."TaxRegime", oa."CompnyName", oa."TaxIdNum", d1."Street" DFcalle, d1."StreetNo" DFnoExterior,		'' DFnoInterior, T0."U_BXP_COLONIA" DFcolonia, T0."U_BXP_LOCALIDAD" DFlocalidad, '' DFreferencia,		T0."U_BXP_MUNICIPIO" DFmunicipio, oa."State" DFestado, 		CASE WHEN oa."Country" = 'MX' THEN 'MEX' ELSE CASE WHEN oa."Country" = 'GP' THEN 'GLP' ELSE oa."Country" END END DFpais, d1."ZipCode" DFcodigoPostal,		NULL, oa."Phone1", oa."E_Mail", NULL		from OADM oa, ADM1 d1 inner join OCST st on d1."State" = st."Code"
+		inner join OCRY ry on d1."Country" = ry."Code"
+		LEFT JOIN "@BXP_CERTDIRS" T0 ON T0."Code" = 'CEX0'

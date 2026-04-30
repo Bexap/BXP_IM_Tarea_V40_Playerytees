@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<BOM>
+	<BO>
+		<UserTablesMD>
+			<Row>
+				<TableName>BXP_INM_CFDI_ARCHVS</TableName>
+				<TableDescription>CFDI - Archivos timbrados</TableDescription>
+				<TableType>bott_DocumentLines</TableType>
+				<Archivable>tNO</Archivable>
+			</Row>
+		</UserTablesMD>
+	</BO>
+	<BO>
+		<UserFieldsMD>
+			<Row>
+				<TableName>@BXP_INM_CFDI_ARCHVS</TableName>
+				<Name>BXP_INM_TIPO</Name>
+				<Description>Indica el tipo de archivo</Description>
+				<Type>db_Alpha</Type>
+				<SubType></SubType>
+				<EditSize>5</EditSize>
+				<Mandatory>tYES</Mandatory>
+				<DefaultValue></DefaultValue>
+				<ValidValues>
+					<ValidValue>
+						<Value>XML</Value>
+						<Description>Archivo XML</Description>
+					</ValidValue>
+					<ValidValue>
+						<Value>PDF</Value>
+						<Description>Archivo PDF</Description>
+					</ValidValue>
+					<ValidValue>
+						<Value>QR</Value>
+						<Description>Imagen QR</Description>
+					</ValidValue>
+				</ValidValues>
+			</Row>
+		</UserFieldsMD>
+	</BO>
+	<BO>
+		<UserFieldsMD>
+			<Row>
+				<TableName>@BXP_INM_CFDI_ARCHVS</TableName>
+				<Name>BXP_INM_DIRE</Name>
+				<Description>Indica el directorio completo donde se encuentra el archivo</Description>
+				<Type>db_Memo</Type>
+				<SubType></SubType>
+				<EditSize></EditSize>
+				<Mandatory>tYES</Mandatory>
+				<DefaultValue></DefaultValue>
+				<ValidValues>
+					<ValidValue>
+						<Value></Value>
+						<Description></Description>
+					</ValidValue>
+				</ValidValues>
+			</Row>
+		</UserFieldsMD>
+	</BO>
+	<BO>
+		<UserFieldsMD>
+			<Row>
+				<TableName>@BXP_INM_CFDI_ARCHVS</TableName>
+				<Name>BXP_INM_NOMB</Name>
+				<Description>Indica el nombre del archivo con su extensión</Description>
+				<Type>db_Alpha</Type>
+				<SubType></SubType>
+				<EditSize>254</EditSize>
+				<Mandatory>tYES</Mandatory>
+				<DefaultValue></DefaultValue>
+				<ValidValues>
+					<ValidValue>
+						<Value></Value>
+						<Description></Description>
+					</ValidValue>
+				</ValidValues>
+			</Row>
+		</UserFieldsMD>
+	</BO>
+</BOM>

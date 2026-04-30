@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<BOM UDO="BXP_CFDI_CAT_OBJIMP">
+	<BO><U_BXP_CFDI_OIMP Tipo="Alfa">01</U_BXP_CFDI_OIMP><U_BXP_CFDI_DESC Tipo="Alfa">No objeto de impuesto.</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_OIMP Tipo="Alfa">02</U_BXP_CFDI_OIMP><U_BXP_CFDI_DESC Tipo="Alfa">Sí objeto de impuesto.</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_OIMP Tipo="Alfa">03</U_BXP_CFDI_OIMP><U_BXP_CFDI_DESC Tipo="Alfa">Sí objeto del impuesto y no obligado al desglose.</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+</BOM>

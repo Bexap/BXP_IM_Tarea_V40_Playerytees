@@ -1,0 +1,27 @@
+SELECT ENC."DocEntry" AS "Codigo", IFNULL(ENC."U_BXP_INM_MODO", '') AS "Modo", IFNULL(ENC."U_BXP_INM_TDOR", '') AS "TipoDocOrigen", 
+IFNULL(ENC."U_BXP_INM_DEOR", '') AS "DocEntryOrigen", IFNULL(ENC."U_BXP_INM_PACT", '') AS "PAC", IFNULL(ENC."U_BXP_INM_TREL", '') AS "TieneRelacionados", 
+IFNULL(ENC."U_BXP_INM_TCOM", '') AS "TieneComplementos", IFNULL(ENC."U_BXP_INM_TADN", '') AS "TieneAdendas", IFNULL(ENC."U_BXP_INM_EDOC", '') AS "EstadoCFDI", 
+IFNULL(ENC."U_BXP_INM_VERS", '') AS "Version", IFNULL(ENC."U_BXP_INM_SERD", '') AS "Serie", IFNULL(ENC."U_BXP_INM_FOLD", '') AS "Folio", 
+TO_NVARCHAR(IFNULL(ENC."U_BXP_INM_FECH", CURRENT_DATE), 'YYYY-MM-DD') AS "Fecha", IFNULL(ENC."CreateTime", 1200) AS "Hora", 
+IFNULL(ENC."U_BXP_INM_SLLO", '') AS "Sello", IFNULL(ENC."U_BXP_INM_CFMP", '') AS "FormaPago", IFNULL(ENC."U_BXP_INM_DFMP", '') AS "FormaPagoDes", 
+IFNULL(ENC."U_BXP_INM_NCER", '') AS "NoCertificado", IFNULL(ENC."U_BXP_INM_CERT", '') AS "Certificado", IFNULL(ENC."U_BXP_INM_CONP", '') AS "CondicionesDePago", 
+IFNULL(ENC."U_BXP_INM_SUBT", 0) AS "SubTotal", IFNULL(ENC."U_BXP_INM_DESC", 0) AS "Descuento", IFNULL(ENC."U_BXP_INM_MNDA", 'MXN') AS "Moneda", 
+IFNULL(ENC."U_BXP_INM_TPCM", 1) AS "TipoCambio", IFNULL(ENC."U_BXP_INM_TOTL", 0) AS "Total", IFNULL(ENC."U_BXP_INM_TPCP", '') AS "TipoDeComprobante", 
+IFNULL(ENC."U_BXP_INM_CEXP", '') AS "Exportacion", IFNULL(ENC."U_BXP_INM_DEXP", '') AS "ExportacionDes", IFNULL(ENC."U_BXP_INM_CMTP", '') AS "MetodoPago", 
+IFNULL(ENC."U_BXP_INM_DMTP", '') AS "MetodoPagoDes", IFNULL(ENC."U_BXP_INM_LGEX", '') AS "LugarExpedicion", IFNULL(ENC."U_BXP_INM_CONF", '') AS "Confirmacion", 
+IFNULL(ENC."U_BXP_INM_CPRD", '') AS "Periodicidad", IFNULL(ENC."U_BXP_INM_DPRD", '') AS "PeriodicidadDes", IFNULL(ENC."U_BXP_INM_CMES", '') AS "Meses", 
+IFNULL(ENC."U_BXP_INM_DMES", '') AS "MesesDes", IFNULL(ENC."U_BXP_INM_ANIO", 2022) AS "Año", IFNULL(ENC."U_BXP_INM_RFCE", '') AS "RfcE", IFNULL(ENC."U_BXP_INM_NOME", '') AS "NombreE", 
+IFNULL(ENC."U_BXP_INM_CRFE", '') AS "RegimenFiscalE", IFNULL(ENC."U_BXP_INM_DRFE", '') AS "RegimenFiscalEDes", IFNULL(ENC."U_BXP_INM_FAAD", '') AS "FacAtrAdquirenteE", 
+IFNULL(ENC."U_BXP_INM_RFCR", '') AS "RfcR", IFNULL(ENC."U_BXP_INM_NOMR", '') AS "NombreR", IFNULL(ENC."U_BXP_INM_DOFR", '') AS "DomicilioFiscalReceptorR", 
+IFNULL(ENC."U_BXP_INM_CPSR", '') AS "ResidenciaFiscalR", IFNULL(ENC."U_BXP_INM_DPSR", '') AS "ResidenciaFiscalRDes", IFNULL(ENC."U_BXP_INM_NRIR", '') AS "NumRegIdTribR", 
+IFNULL(ENC."U_BXP_INM_CRFR", '') AS "RegimenFiscalReceptorR", IFNULL(ENC."U_BXP_INM_DRFR", '') AS "RegimenFiscalReceptorRDes", IFNULL(ENC."U_BXP_INM_CUSO", '') AS "UsoCFDI", 
+IFNULL(ENC."U_BXP_INM_DUSO", '') AS "UsoCFDIDes", IFNULL(ENC."U_BXP_INM_CSAT", '') AS "NoCertificadoSAT", IFNULL(ENC."U_BXP_INM_SSAT", '') AS "SelloSAT", 
+IFNULL(ENC."U_BXP_INM_ERRO", '') AS "Error", IFNULL(ENC."U_BXP_INM_UUID", '') AS "UUID", 
+IFNULL((SELECT MND."U_BXP_CFDI_DECM" FROM "@BXP_CFDI_CAT_MONEDA" MND 
+		WHERE MND."U_BXP_CFDI_MNDA" = CASE WHEN IFNULL(ENC."U_BXP_INM_MNDA", 'MXN') = 'XXX' THEN 'MXN' ELSE IFNULL(ENC."U_BXP_INM_MNDA", 'MXN') END), 2) AS "NumDecimales", 
+IFNULL(ENC."U_BXP_INM_VERP", '2.0') AS "VersionP", IFNULL(ENC."U_BXP_INM_RIVA", 0) AS "TotalRetencionesIVA", IFNULL(ENC."U_BXP_INM_RISR", 0) AS "TotalRetencionesISR", 
+IFNULL(ENC."U_BXP_INM_RIEP", 0) AS "TotalRetencionesIEPS", IFNULL(ENC."U_BXP_INM_TBA6", 0) AS "TotalTrasladosBaseIVA16", IFNULL(ENC."U_BXP_INM_TIA6", 0) AS "TotalTrasladosImpuestoIVA16", 
+IFNULL(ENC."U_BXP_INM_TBA8", 0) AS "TotalTrasladosBaseIVA8", IFNULL(ENC."U_BXP_INM_TIA8", 0) AS "TotalTrasladosImpuestoIVA8", IFNULL(ENC."U_BXP_INM_TBA0", 0) AS "TotalTrasladosBaseIVA0", 
+IFNULL(ENC."U_BXP_INM_TIA0", 0) AS "TotalTrasladosImpuestoIVA0", IFNULL(ENC."U_BXP_INM_TBAE", 0) AS "TotalTrasladosBaseIVAExento", IFNULL(ENC."U_BXP_INM_MOTP", 0) AS "MontoTotalPagos"
+FROM "@BXP_INM_CFDI_HEADER" ENC 
+WHERE "DocEntry" = @1; 

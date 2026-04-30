@@ -1,0 +1,328 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{128F30FB-CDA4-4DB1-B6B9-079D6602A247}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>BXP_TimbradoInvoiceManager</RootNamespace>
+    <AssemblyName>BXP_TimbradoInvoiceManager</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>BXP_TimbradoInvoiceManager.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>BXP_TimbradoInvoiceManager.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalSAP">
+      <HintPath>..\..\CrystalSAP.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.SAPbobsCOM">
+      <HintPath>..\..\..\..\..\DLL\SAP\DLL DI API Sap10\DI_API_64\Interop.SAPbobsCOM.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Interop.SAPbouiCOM">
+      <HintPath>..\..\..\..\..\DLL\SAP\DLL DI API Sap10\DI_API_64\Interop.SAPbouiCOM.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="SupportLayer">
+      <HintPath>..\..\SupportLayer.dll</HintPath>
+    </Reference>
+    <Reference Include="SupportSAP">
+      <HintPath>..\..\SupportSAP.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="TimbradoCFDi32Test_x86">
+      <HintPath>..\..\TimbradoCFDi32Test_x86.dll</HintPath>
+    </Reference>
+    <Reference Include="TimbradoCFDi32_x86">
+      <HintPath>..\..\TimbradoCFDi32_x86.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+    <Import Include="System.Threading.Tasks" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Addendas\Kymberly\BXP_ADD_Kymberly.vb" />
+    <Compile Include="Addendas\Liverpool\BXP_ADD_Liverpool.vb" />
+    <Compile Include="Addendas\Nestle\BXP_ADD_Nestle.vb" />
+    <Compile Include="Addendas\Suburbia\BXP_ADD_Suburbia.vb" />
+    <Compile Include="Clases\FormatoXML.vb" />
+    <Compile Include="Clases\SendMail.vb" />
+    <Compile Include="Clases\TimbrarCFDI.vb" />
+    <Compile Include="CLS\DocTXT.vb" />
+    <Compile Include="CLS\DocXML.vb" />
+    <Compile Include="CLS\Log.vb" />
+    <Compile Include="CLS\ManejoArchivos.vb" />
+    <Compile Include="CLS\ManejoDirectorios.vb" />
+    <Compile Include="Complementos\CartaPorte\BXP_COM_CartaPorte.vb" />
+    <Compile Include="Complementos\CartaPorte\BXP_COM_CartaPorte31.vb" />
+    <Compile Include="Complementos\ComercioExterior\BXP_COM_CE.vb" />
+    <Compile Include="Complementos\Detallista\BXP_COM_Detallista.vb" />
+    <Compile Include="Complementos\Donaciones\BXP_COM_DONAT.vb" />
+    <Compile Include="Complementos\ImpuestosLocales\BXP_COM_CIL.vb" />
+    <Compile Include="Modulos\Genericas.vb" />
+    <Compile Include="Modulos\Globales.vb" />
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Web References\ConsultaCFDIService\Reference.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+    <Compile Include="Web References\TimbraEDICOMCFDi32\Reference.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.map</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="app.config" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\ConsultaCFDIService\Acuse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\ConsultaCFDIService\ConsultaCFDIService.wsdl" />
+    <None Include="Web References\ConsultaCFDIService\ConsultaCFDIService.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\ConsultaCFDIService\ConsultaCFDIService0.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\ConsultaCFDIService\ConsultaCFDIService1.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Web References\ConsultaCFDIService\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+    <None Include="Web References\TimbraEDICOMCFDi32\CancelaResponse.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TimbraEDICOMCFDi32\CancelData.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TimbraEDICOMCFDi32\CancelQueryData.datasource">
+      <DependentUpon>Reference.map</DependentUpon>
+    </None>
+    <None Include="Web References\TimbraEDICOMCFDi32\CFDi.wsdl" />
+    <None Include="Web References\TimbraEDICOMCFDi32\Reference.map">
+      <Generator>MSDiscoCodeGenerator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Archivos\CFDI\BaseCFDI40.xml" />
+    <EmbeddedResource Include="Archivos\CFDI\BaseCFDI40_CP.xml" />
+    <EmbeddedResource Include="Archivos\CFDI\BaseComplementoCartaPorte20.xml" />
+    <EmbeddedResource Include="Archivos\CFDI\BaseComplementoComercioExterior - Copia.xml" />
+    <EmbeddedResource Include="Archivos\CFDI\BaseComplementoComercioExterior.xml" />
+    <EmbeddedResource Include="Archivos\CFDI\BaseComplementoPago20.xml" />
+    <EmbeddedResource Include="Archivos\CFDI\BaseDetallista.xml" />
+    <EmbeddedResource Include="Archivos\CFDI\BaseKymberly.xml" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_CMX_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_CMX_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_Kim_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_Kim_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_Nes_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_Nes_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_S_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_S_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_S_03.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_W_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_W_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_W_03.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_W_04.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_W_05.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_W_06.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CE.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CE_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CE_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CE_03.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Conceptos.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Correos.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CorreosP.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Correos_C.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CP.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CP_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CP_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CP_03.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CP_04.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CP_05.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_DocRelacionados.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_FechaTim.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Header.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Impuestos.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Impuestos_PorLinea.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Impuestos_Totales - Copia.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Impuestos_Totales.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Pagos_DocRel.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Pagos_ImpDoc_PorDoc_PorTipoImp.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Pagos_ImpPago_PorTipoImp.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Pagos_Pago.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Parte_PorLinea.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Serie.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCredencialesBD.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCredencialesPAC.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerInfoCertificado.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerReporteIngresosEgresos.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerTaxIdNum.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerViasAccesoSAP.sql" />
+    <EmbeddedResource Include="Archivos\XSLT\cadenaoriginal_4_0.xslt">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Archivos\Consultas\SQL\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferences Include="Web References\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WebReferenceUrl Include="https://cfdiws.sedeb2b.com/EdiwinWS/services/CFDi%3fwsdl">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\TimbraEDICOMCFDi32\</RelPath>
+      <UpdateFromURL>https://cfdiws.sedeb2b.com/EdiwinWS/services/CFDi%3fwsdl</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>BXP_TimbradoInvoiceManager_TimbraEDICOMCFDi32_CFDiService</CachedSettingsPropName>
+    </WebReferenceUrl>
+    <WebReferenceUrl Include="https://consultaqr.facturaelectronica.sat.gob.mx/ConsultaCFDIService.svc">
+      <UrlBehavior>Dynamic</UrlBehavior>
+      <RelPath>Web References\ConsultaCFDIService\</RelPath>
+      <UpdateFromURL>https://consultaqr.facturaelectronica.sat.gob.mx/ConsultaCFDIService.svc</UpdateFromURL>
+      <ServiceLocationURL>
+      </ServiceLocationURL>
+      <CachedDynamicPropName>
+      </CachedDynamicPropName>
+      <CachedAppSettingsObjectName>MySettings</CachedAppSettingsObjectName>
+      <CachedSettingsPropName>BXP_TimbradoInvoiceManager_ConsultaCFDIService_ConsultaCFDIService</CachedSettingsPropName>
+    </WebReferenceUrl>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_LIV_01.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_LIV_02.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_LIV_03.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_LIV_04.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_LIV_05.sql" />
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_LIV_06.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_CMX_03.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Addenda_CMX_04.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CorreosP - Copia.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_CorreosP - Copia %282%29.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_ObtenerCFDI_Correos2.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Archivos\Consultas\Hana\BXP_Hana_RevisarTimbrado.sql" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+</Project>

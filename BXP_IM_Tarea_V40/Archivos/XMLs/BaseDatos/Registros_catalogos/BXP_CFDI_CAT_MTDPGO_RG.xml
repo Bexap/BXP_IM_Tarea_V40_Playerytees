@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<BOM UDO="BXP_CFDI_CAT_MTDPGO">
+	<BO><U_BXP_CFDI_MEPA Tipo="Alfa">PUE</U_BXP_CFDI_MEPA><U_BXP_CFDI_DESC Tipo="Alfa">Pago en una sola exhibición</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_MEPA Tipo="Alfa">PPD</U_BXP_CFDI_MEPA><U_BXP_CFDI_DESC Tipo="Alfa">Pago en parcialidades o diferido</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+</BOM>

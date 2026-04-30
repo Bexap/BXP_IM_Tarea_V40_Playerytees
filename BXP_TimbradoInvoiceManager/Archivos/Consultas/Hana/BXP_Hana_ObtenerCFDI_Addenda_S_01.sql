@@ -1,0 +1,30 @@
+SELECT 1 "RowOrder", 
+       OI."DocNum" "RemisionNo",
+       'Remision1' "RemisionId",
+       'Pedidos1' "PedidosId",
+       O."OwnerIdNum" "Proveedor", 
+	   '0' "Consecutivo",
+       OI."DocDate" "FechaRemision", 
+	   B1."U_TIENDA" "Tienda",
+       CASE WHEN OI."DocCur" = 'MXN' THEN '1' ELSE CASE WHEN OI."DocCur" = 'USD' THEN '2' ELSE CASE WHEN OI."DocCur" = 'EUR' THEN '3' ELSE '0' END END END "TipoMoneda",
+       1 "TipoBulto", 
+	   B1."U_GLN" "EntregaMercancia",
+       'true' "CumpleReqFiscales",
+       (SELECT SUM(T1."Quantity"/IT."U_SI7_BTLCASE") FROM INV1 T1 inner join OITM IT on T1."ItemCode" = IT."ItemCode" WHERE T1."DocEntry" = OI."DocEntry") "CantidadBultos",
+	   0 "OtrosImpuestos", 
+	   1 "CantidadPedidos",
+	   OI."U_CITA_ENTREGA" "FechaEntregaMercancia",
+	   OI."NumAtCard" "FolioPedido",
+	   (SELECT SUM(T1."Quantity"/IT."U_SI7_BTLCASE") FROM INV1 T1 inner join OITM IT on T1."ItemCode" = IT."ItemCode" WHERE T1."DocEntry" = OI."DocEntry") "CantidadArticulos",
+	   CASE WHEN LENGTH(IFNULL(OI."U_folio_entrada", ''))=0 THEN OI."NumAtCard" ELSE OI."U_folio_entrada" end Cita,
+	   CASE WHEN LENGTH(OI."U_extemporanea") = 0 THEN null ELSE OI."U_extemporanea" END "FolioNotaEntrada",
+	   CASE WHEN IFNULL(OI."U_extemporanea",'') = '' THEN null ELSE 'true' END    PedidoEmitidoProveedor,
+	   OI."DocTotal" - OI."VatSum" - OI."WTSum" "SubTotal",
+	   OI."DocTotal" "Total",
+	   0 "Descuentos",
+       OI."VatSum" ImpIvaTotal,
+       OI."WTSum" ImpIepsTotal 
+FROM OINV OI
+	INNER JOIN OCRD O on OI."CardCode" = O."CardCode" 
+	LEFT JOIN CRD1 B1 on OI."CardCode" = B1."CardCode" and OI."ShipToCode" = B1."Address"
+WHERE OI."DocEntry" = @1; 

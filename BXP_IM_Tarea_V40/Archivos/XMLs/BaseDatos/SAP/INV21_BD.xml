@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<BOM>
+	<BO>
+		<UserFieldsMD>
+			<Row>
+				<TableName>INV21</TableName>
+				<Name>LinkRefTyp</Name>
+				<Description>Código relación SAT</Description>
+				<Type>db_Alpha</Type>
+				<SubType></SubType>
+				<EditSize>254</EditSize>
+				<Mandatory>tNO</Mandatory>
+				<DefaultValue></DefaultValue>
+				<ValidValues>
+					<ValidValue>
+						<Value></Value>
+						<Description></Description>
+					</ValidValue>
+				</ValidValues>
+			</Row>
+		</UserFieldsMD>
+	</BO>
+</BOM>

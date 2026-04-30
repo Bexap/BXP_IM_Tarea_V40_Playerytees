@@ -1,0 +1,6 @@
+SELECT IFNULL(ENC."U_BXP_INM_DEOR", '') AS "DocEntryOrigen"
+
+FROM "@BXP_INM_CFDI_HEADER" ENC 
+
+WHERE ENC."DocEntry" = @1; 
+

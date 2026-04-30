@@ -1,0 +1,3 @@
+SELECT COUNT("AliasID") EXISTE  
+FROM CUFD 
+WHERE "TableID" = '@1' AND "AliasID" = '@2'

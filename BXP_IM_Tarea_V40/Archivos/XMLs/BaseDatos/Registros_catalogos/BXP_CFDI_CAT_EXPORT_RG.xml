@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<BOM UDO="BXP_CFDI_CAT_EXPORT">
+	<BO><U_BXP_CFDI_EXPR Tipo="Alfa">01</U_BXP_CFDI_EXPR><U_BXP_CFDI_DESC Tipo="Alfa">No aplica</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_EXPR Tipo="Alfa">02</U_BXP_CFDI_EXPR><U_BXP_CFDI_DESC Tipo="Alfa">Definitiva con clave A1</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_EXPR Tipo="Alfa">03</U_BXP_CFDI_EXPR><U_BXP_CFDI_DESC Tipo="Alfa">Temporal</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_EXPR Tipo="Alfa">04</U_BXP_CFDI_EXPR><U_BXP_CFDI_DESC Tipo="Alfa">Definitiva con clave distinta a A1 o cuando no existe enajenación en términos del CFF</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">25/02/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+</BOM>

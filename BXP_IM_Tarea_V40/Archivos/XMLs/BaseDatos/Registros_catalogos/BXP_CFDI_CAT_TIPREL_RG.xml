@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-16"?>
+<BOM UDO="BXP_CFDI_CAT_TIPREL">
+	<BO><U_BXP_CFDI_TIRE Tipo="Alfa">01</U_BXP_CFDI_TIRE><U_BXP_CFDI_DESC Tipo="Alfa">Nota de crédito de los documentos relacionados</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_TIRE Tipo="Alfa">02</U_BXP_CFDI_TIRE><U_BXP_CFDI_DESC Tipo="Alfa">Nota de débito de los documentos relacionados</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_TIRE Tipo="Alfa">03</U_BXP_CFDI_TIRE><U_BXP_CFDI_DESC Tipo="Alfa">Devolución de mercancía sobre facturas o traslados previos</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_TIRE Tipo="Alfa">04</U_BXP_CFDI_TIRE><U_BXP_CFDI_DESC Tipo="Alfa">Sustitución de los CFDI previos</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_TIRE Tipo="Alfa">05</U_BXP_CFDI_TIRE><U_BXP_CFDI_DESC Tipo="Alfa">Traslados de mercancías facturados previamente</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_TIRE Tipo="Alfa">06</U_BXP_CFDI_TIRE><U_BXP_CFDI_DESC Tipo="Alfa">Factura generada por los traslados previos</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+	<BO><U_BXP_CFDI_TIRE Tipo="Alfa">07</U_BXP_CFDI_TIRE><U_BXP_CFDI_DESC Tipo="Alfa">CFDI por aplicación de anticipo</U_BXP_CFDI_DESC><U_BXP_CFDI_FIVG Tipo="Fecha">01/01/2022</U_BXP_CFDI_FIVG><U_BXP_CFDI_FFVG Tipo="Fecha"></U_BXP_CFDI_FFVG></BO>
+</BOM>
+
+
+

@@ -1,0 +1,3 @@
+SELECT COUNT("Code") EXISTE 
+FROM "@BXP_INM_CONFIG" 
+WHERE "Code" = 'CON' 

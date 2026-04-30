@@ -1,0 +1,3 @@
+SELECT TOP 1 T0."DocCode" AS "Codigo" 
+FROM "RDOC" T0 
+WHERE T0."TypeCode" @1 AND T0."DocName" LIKE 'BXP_INM_CFDI40'; 

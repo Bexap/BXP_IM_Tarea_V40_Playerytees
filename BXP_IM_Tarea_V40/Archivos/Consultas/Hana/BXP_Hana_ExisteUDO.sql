@@ -1,0 +1,3 @@
+SELECT COUNT("Code") EXISTE 
+FROM OUDO 
+WHERE "Code" = '@1' 
